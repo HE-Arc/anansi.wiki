@@ -6,11 +6,26 @@ Le principe du jeu est simple : chaque joueur pioche sept cartes blanches qui co
 
 Le maître du jeu choisit ensuite la carte blanche qu'il trouve la plus amusante, et son propriétaire gagne un point. Le jeu continue ensuite avec un nouveau joueur désigné comme maître du jeu à chaque tour. Le premier joueur à atteindre un nombre de points prédéterminé remporte la partie.
 
-Les règles de "Limite Limite" sont assez simples, mais il y a quelques règles supplémentaires à prendre en compte pour rendre le jeu plus intéressant et plus équitable. Par exemple, il est interdit de faire des références explicites à des personnes réelles ou de prononcer des propos offensants ou discriminatoires.
-
-En résumé, "Limite Limite" est un jeu de société amusant et convivial qui mettra à l'épreuve votre créativité et votre sens de l'humour.
 
 # Objectifs principaux
 
+- Gestion des utilisateurs
+ - Connexion / Déconnexion
+ - Création de compte
+ - Page de profil
+
+- Gestion des cartes
+ - CRUD sur les jeux de cartes
+ - CRUD sur les cartes (rouges et bleues (à trous))
+
 # Objectifs secondaires
 
+- Mise en place du jeu
+ - Création d'une partie
+ - Rejoindre une partie
+ - Attribution des cartes rouges
+ - Sélection du maître de jeu + Sélection de la carte bleue
+ - Choix des cartes rouges pour les joueurs, pour combler la carte à trous
+ - Choix du vainqueur par le maître du jeu
+ - Affichage du point + Attribution des points
+ - Round suivant
