@@ -13,10 +13,12 @@ Le maître du jeu choisit ensuite la carte blanche qu'il trouve la plus amusante
  - Connexion / Déconnexion
  - Création de compte
  - Page de profil
+ - Ajouter au favoris un jeu de carte
 
 - Gestion des cartes
  - CRUD sur les jeux de cartes
  - CRUD sur les cartes (rouges et bleues (à trous))
+ - Recherche jeu de carte
 
 # Objectifs secondaires
 
