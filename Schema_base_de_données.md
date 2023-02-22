@@ -10,6 +10,8 @@ Un utilisateur possède des "decks" de cartes (table `CardGames`). Ceux-ci peuve
 
 Chaque deck possède des cartes à trous (`ClozedCard`), ainsi que des cartes pour combler ces trous (`ResponseCards`).
 
+Une carte ne peut être affectée qu'à un seul deck.
+
 ### Favoris
 
 Un utilisateur peut ajouter un deck (le sien ou un deck publique appartenant à un autre utilisateur) dans ses favoris. Cela facilitera la sélection du deck à utiliser lors d'une partie.
