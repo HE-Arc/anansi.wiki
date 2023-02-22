@@ -18,7 +18,7 @@ Le maître du jeu choisit ensuite la carte blanche qu'il trouve la plus amusante
 - Gestion des cartes
  - CRUD sur les jeux de cartes
  - CRUD sur les cartes (rouges et bleues (à trous))
- - Recherche jeu de carte
+ - Recherche jeux de cartes
 
 # Objectifs secondaires
 
