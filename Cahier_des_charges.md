@@ -27,5 +27,5 @@ Le maître du jeu choisit ensuite la carte blanche qu'il trouve la plus amusante
  - Sélection du maître de jeu + Sélection de la carte bleue
  - Choix des cartes rouges pour les joueurs, pour combler la carte à trous
  - Choix du vainqueur par le maître du jeu
- - Affichage du point + Attribution des points
+ - Affichage du gagnant + Attribution des points
  - Round suivant
